@@ -5,4 +5,4 @@ Medium : https://medium.com/coupang-engineering/%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%
 
 클린코더스 : https://www.youtube.com/playlist?list=PLeQ0NTYUDTmMM71Jn1scbEYdLFHz5ZqFA 
 
-우아한Tech : finding-kibana-dev.11stcorp.com:5601 
+우아한Tech : https://www.youtube.com/watch?v=ssDMIcPBqUE
